@@ -1,3 +1,25 @@
 <resources>
     <string name="app_name">Grocery</string>
+    <string name="error_save_failed">Could not save the item. Please try again.</string>
+    <string name="error_update_failed">Could not update the item. Please try again.</string>
+    <string name="error_delete_failed">Could not delete the item. Please try again.</string>
+    <string name="error_snapshot_failed">Could not save the cost snapshot. Please try again.</string>
+    <string name="edit_item">Edit item</string>
+    <string name="error_invalid_name">Enter a name (1-100 characters)</string>
+    <string name="error_invalid_quantity">Enter a quantity from 1 to 9999</string>
+    <string name="error_invalid_price">Enter a price from 1 to 9999999</string>
+    <string name="empty_list">Your grocery list is empty. Tap + to add an item.</string>
+    <string name="total_cost_label">Total Cost: ₹%1$d</string>
+    <string name="edit">Edit</string>
+    <string name="search_hint">Search items</string>
+    <string name="filter_all">All</string>
+    <string name="no_matching_items">No matching items</string>
+    <string name="purchased">Purchased</string>
+    <string name="remaining_cost_label">Remaining: ₹%1$d</string>
+    <string name="save_snapshot">Save snapshot</string>
+    <string name="history">History</string>
+    <string name="snapshot_saved">Snapshot saved</string>
+    <string name="cost_history_title">Cost History</string>
+    <string name="no_history">No saved snapshots yet.</string>
+    <string name="delete_snapshot">Delete snapshot</string>
 </resources>
