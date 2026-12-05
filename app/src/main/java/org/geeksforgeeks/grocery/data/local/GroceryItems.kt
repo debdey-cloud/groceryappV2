@@ -2,32 +2,32 @@ package org.geeksforgeeks.grocery.data.local
 
 import androidx.room.ColumnInfo
 import androidx.room.Entity
+import androidx.room.Index
 import androidx.room.PrimaryKey
 
-// This is a data class which store data.
-// Entities class create a table in database,
-// in our database we will create three column
-
-@Entity(tableName = "grocery_items")
+// Entity class: creates the grocery_items table.
+@Entity(
+    tableName = "grocery_items",
+    indices = [Index(value = ["itemName"]), Index(value = ["category"])]
+)
 data class GroceryItems(
 
-    // create itemName variable to
-    // store grocery items.
     @ColumnInfo(name = "itemName")
     var itemName: String,
 
-    // create itemQuantity variable
-    // to store grocery quantity.
     @ColumnInfo(name = "itemQuantity")
     var itemQuantity: Int,
 
-    // create itemPrice variable to
-    // store grocery price.
     @ColumnInfo(name = "itemPrice")
-    var itemPrice: Int
+    var itemPrice: Int,
+
+    // One of GroceryCategory labels; 'Other' by default.
+    @ColumnInfo(name = "category", defaultValue = "Other")
+    var category: String = GroceryCategory.OTHER.label,
+
+    @ColumnInfo(name = "purchased", defaultValue = "0")
+    var purchased: Boolean = false
 ) {
-    // Primary key is a unique key
-    // for different database.
     @PrimaryKey(autoGenerate = true)
     var id: Int? = null
 }

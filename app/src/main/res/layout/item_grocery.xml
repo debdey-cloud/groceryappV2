@@ -55,6 +55,26 @@
         app:layout_constraintStart_toEndOf="@+id/txtItemQuantity"
         app:layout_constraintTop_toTopOf="@+id/txtItemQuantity" />
 
+    <CheckBox
+        android:id="@+id/cbPurchased"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/purchased"
+        android:buttonTint="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <ImageButton
+        android:id="@+id/ibEdit"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:backgroundTint="@android:color/transparent"
+        android:contentDescription="@string/edit"
+        android:src="@android:drawable/ic_menu_edit"
+        app:layout_constraintEnd_toStartOf="@+id/ibDelete"
+        app:layout_constraintTop_toTopOf="parent"
+        app:tint="@color/white" />
+
     <ImageButton
         android:id="@+id/ibDelete"
         android:layout_width="wrap_content"
